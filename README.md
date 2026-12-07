@@ -1,6 +1,6 @@
 # Movie Database
 
-A command-line movie database built during the Masterschool Python bootcamp.
+A command-line movie database built during my training at MSIT (Master School Institute of Technology).
 Movies and their ratings are stored in a dictionary and managed through a
 colored menu.
 
